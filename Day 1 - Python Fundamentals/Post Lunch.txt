@@ -1,0 +1,3 @@
+1. Go through the PPT
+2. Practice 10 basic examples
+	https://www.programiz.com/python-programming/examples?category=22

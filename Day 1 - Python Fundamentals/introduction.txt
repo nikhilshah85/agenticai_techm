@@ -1,0 +1,31 @@
+
+
+
+
+
+	Compiler (python language also provides the compiler)
+	code --> compiler --> bytecode(machine code) ---> execution
+
+		compiler - 
+		checks for the error, syntax, warnings etc.. if there is an error it will not proceed
+
+	interpreter 
+	code(HTML, CSS, JS) --> execution (code executes directly at runtime) - no compilation 
+
+
+	data types
+	int - to declare a number
+	bool - to declare a Boolean (yea/no) - true/false - 0/1
+
+
+		string firstName = "Nikhil"
+		int age = 85
+		bool isEmployeed = true
+		float height = 6.9
+		list languages = ["English","German","French".....]
+
+
+
+
+
+
