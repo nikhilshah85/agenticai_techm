@@ -1,0 +1,7 @@
+python binaries
+	bytes - immutable
+	bytearray - mutable
+	memoryview - 
+
+
+import sys

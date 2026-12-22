@@ -1,0 +1,29 @@
+
+name = "Nikhil"
+name = "Paul"
+
+
+print(name)
+
+------
+name1 = "Nikhil"
+name2 = "Paul"
+
+print(name1)
+print(name2)
+
+---imageing reading an excel file
+
+----
+so when you have to store multiple values of same data type, you can use collection
+names = ["Nikhil","Paul","Sam","Harry","Cooper"......] -- this is a collection
+
+professor = {name:"Nikhil",lastName:"Shah",profession="Trainer",age=90, gender="Male", height:6.12,isMarried:true}
+
+
+banking example 
+
+
+
+print(names[3])
+
