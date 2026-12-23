@@ -1,0 +1,6 @@
+Accounts class, 
+
+	accNo, accName, accLastName, accBalance, accIsActive, 
+
+Withdraw(amount) - takes the amount to withdraw as a parameter, will minus that amount from accBalance and returns the new balance
+Deposit(amount) - takes the amount to deposit as a parameter, will add that amount to accBalance and returns the new balance

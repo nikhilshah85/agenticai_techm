@@ -1,0 +1,5 @@
+for inheritance - create an checking account
+	it will have additional property as 
+		overdraftEnabled = True or false
+
+	it should have a method to toggleOverDraftFacility (this will just turn It to true or false)

@@ -1,0 +1,15 @@
+create a class in another .py file for an employee
+	empno, name, designation, salary, deptno, isPermenant, leave_days_available ?
+
+	for designation, keep Developer or HR or Accounts
+
+
+	functions 
+		apply leave (days) - developer can apply max for 5 days, 
+				     HR max 3 days
+				     accounts max 8 days
+
+		
+		giveRaise(pass amount) 
+
+		

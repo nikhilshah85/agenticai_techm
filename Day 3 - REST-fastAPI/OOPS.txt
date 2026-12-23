@@ -1,0 +1,55 @@
+1. OOPS 
+2. FastAPI - with swagger
+---------------------------------------------------------------------------------------------------------------------------
+
+
+
+
+
+						Object Oriented programming system/structure
+
+1. blueprint - class
+2. OOPS is an standard way to design the classes
+
+	there are 4 pillars to this
+
+		1. Abstraction - consider only properties and functions needed in the scope of software
+			properties
+			function 
+		2. Encapsulation - create software which are very easy to use, but very very difficult to understand how it works			you encapsulate - put a wrapper in a function, around a variables
+		3. Inheritance - reuse
+
+		4. Polymorphism - same function name,different behaviour
+
+
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	

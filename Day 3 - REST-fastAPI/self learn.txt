@@ -1,0 +1,21 @@
+Topic Name : eg RAG in AI
+
+
+--
+What
+Why
+Where
+When
+How
+
+Dos and Don'ts
+
+advantages and drawbacks
+
+alternatives
+
+examples
+
+create a POC - proof of concepts
+
+--- keep adding the knowledge on this as the time goes
