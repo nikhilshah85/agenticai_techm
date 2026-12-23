@@ -1,0 +1,24 @@
+Python allows you to create - virtual environment - which is a recommended way of working on projects
+
+
+
+as a developer you may work on multiple projects
+
+some project needs python 3.5
+some project needs python 3.12
+some project needs python 3.14
+new project to be on python 3.16
+
+so how can we have multiple versions
+
+---
+all this projects will need its own packages
+
+eg. project 2 needs to have langchain 
+	langchain 2.01 
+
+    project 3 needs to have langchain 
+	langchain 1.5
+
+
+to solve this project - python says, install python 3.7 or above at OS level
