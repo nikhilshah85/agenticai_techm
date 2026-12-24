@@ -1,0 +1,10 @@
+2026-12-24 20:25:43,412 - INFO - This is an info message
+2026-12-24 20:25:46,720 - DEBUG - User entered a valid number: 5
+2026-12-24 20:25:46,720 - INFO - User entered a positive number: 5
+2026-12-24 20:26:32,369 - INFO - This is an info message
+2026-12-24 20:26:34,577 - ERROR - User entered an invalid input
+2026-12-24 20:26:41,408 - INFO - This is an info message
+2026-12-24 20:26:44,180 - DEBUG - User entered a valid number: 50
+2026-12-24 20:26:44,180 - INFO - User entered a positive number: 50
+2026-12-24 20:27:01,107 - INFO - This is an info message
+2026-12-24 20:27:06,922 - ERROR - User entered an invalid input
