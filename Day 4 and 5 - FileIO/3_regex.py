@@ -23,8 +23,12 @@ from myimports import *
 
 password = input("Enter your password: ")
 # Validate the password using regex
-password_pattern = r'^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$'
-if re.match(password_pattern, password):
-    print("Valid password.")
-else:
-    print("Invalid password. Password must be at least 8 characters long, contain at least one uppercase letter, one lowercase letter, one digit, and one special character.")
+# password_pattern = r'^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$'
+# if re.match(password_pattern, password):
+#     print("Valid password.")
+# else:
+#     print("Invalid password. Password must be at least 8 characters long, contain at least one uppercase letter, one lowercase letter, one digit, and one special character.")
+
+favNumber = input("Please enter your fav Number")
+addtional = int(favNumber) + 20
+print(favNumber)

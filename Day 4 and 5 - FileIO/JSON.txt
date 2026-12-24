@@ -1,0 +1,16 @@
+JSON 
+	json works in a key and a value pair
+		key as well as values are in ""
+	JSON Object
+	JSON Array or objects
+
+	
+
+	45XX-XXXX-XXXX-89XX
+	
+
+	during regestring for a new account,we ask user to choose a password
+		we want to make sure
+			It has a number
+			it has 1 capital alphabet
+			it has 1 non-numeric / non-alphabetic characher like @ or @ or $ or %

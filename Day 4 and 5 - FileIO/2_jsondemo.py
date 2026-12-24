@@ -1,5 +1,5 @@
+"""This is a demo to learn and understand JSON package with python"""
 import json
-
 product = {
     "pId": 101,
     "name": "Laptop",

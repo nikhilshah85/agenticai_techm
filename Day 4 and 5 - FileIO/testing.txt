@@ -1,0 +1,6 @@
+			we use unit testing
+				and it follows a patter - AAA
+
+				Arrange - what do u want to test (function, class, constructor etc...)
+				Assert - what should the test do ? pass and fail conditions
+				Act - apply the test with the functions provided by test libraies

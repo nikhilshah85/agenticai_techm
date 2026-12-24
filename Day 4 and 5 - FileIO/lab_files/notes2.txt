@@ -1,0 +1,12 @@
+Python file handling 
+Hello and welcome to files in python 
+Angel
+Rodriques
+Manhattan
+
+{
+  "pId": 101,
+  "name": "Laptop",
+  "price": 999.99,
+  "isInStock": true
+}
